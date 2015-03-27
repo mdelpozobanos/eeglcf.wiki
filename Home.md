@@ -1,0 +1,1 @@
+Full documentation available within [ReadTheDocs](http://eeglcf.readthedocs.org/en/latest/)
